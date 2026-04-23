@@ -1,6 +1,6 @@
 # Nothing Theme Child
 
-This is a child theme for the [Nothing Theme](https://github.com/your-repo/nothing-theme).
+This is a child theme for the [Nothing Theme](https://github.com/mouadbt/nothing-theme).
 
 ## Description
 
